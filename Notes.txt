@@ -1,0 +1,46 @@
+| Term          | Meaning                |
+| ------------- | ---------------------- |
+| Header        | Metadata of request    |
+| Authorization | Header for credentials |
+| Token         | Proof of access        |
+| Middleware    | Guard before handler   |
+| `GetHeader()` | Reads header value     |
+| `Abort()`     | Stops request          |
+| `Next()`      | Continue request       |
+
+
+pg port: 5432
+
+
+GIN:
+Gen Setup: 
+1. go mod {Foldername} (if you haavent)
+2. go get -u github.com/gin-gonic/gin 
+Import  "github.com/gin-gonic/gin" 
+
+func(c *gin.Context) {
+""
+}
+
+http.StatusOK              // 200
+http.StatusCreated         // 201
+http.StatusBadRequest      // 400
+http.StatusUnauthorized    // 401
+http.StatusForbidden       // 403
+http.StatusNotFound        // 404
+http.StatusInternalServerError // 500
+
+
+gin.H{"message": "Signup successful"} //header or like the sturct text idk
+
+Middleware: Code that runs before your main logic.
+
+c.Next(): "Keep going."
+
+c.Abort(): "Stop right here."
+
+r.Group(): A way to organize routes (e.g., all /admin routes) and apply middleware to them at once.
+
+private data is just so the public cant acces it//
+
+Route group = access contro
